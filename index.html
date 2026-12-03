@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fafafa" />
+    <meta name="description" content="Meitheal is an open-source local runner and application SDK. Build apps that share one workspace." />
+    <meta property="og:title" content="Meitheal — Local apps. One workspace." />
+    <meta property="og:description" content="An open-source local runner and SDK for apps that work together." />
+    <meta property="og:type" content="website" />
+    <title>Meitheal — Local apps. One workspace.</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Meitheal home">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 30 27H2L16 3Z" fill="currentColor"/><path d="m16 13 7.3 13H8.7L16 13Z" fill="#fafafa"/></svg>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-name">MEITHEAL<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="https://meithealjs.github.io/docs/">Docs</a>
+          <a href="https://meithealjs.github.io/docs/guides/">Guides</a>
+          <a href="#features">Features</a>
+          <a href="#get-started">Get started</a>
+        </nav>
+        <div class="header-actions">
+          <a class="header-github" href="https://github.com/William-McGonagle/meitheal" aria-label="Meitheal on GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1 1.57-.77 1.93-1.18.1-.73.4-1.23.72-1.51-2.5-.29-5.14-1.25-5.14-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15A10.8 10.8 0 0 1 12 4.45c.96 0 1.93.13 2.83.38 2.15-1.45 3.1-1.15 3.1-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.64 5.27-5.15 5.55.41.36.77 1.04.77 2.1v3.12c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg>
+          </a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="https://meithealjs.github.io/docs/">Docs</a><a href="https://meithealjs.github.io/docs/guides/">Guides</a><a href="#features">Features</a><a href="#get-started">Get started</a><a href="https://github.com/William-McGonagle/meitheal">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true">MEITHEAL</div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> OPEN SOURCE · LOCAL FIRST</p>
+          <h1 id="hero-title">Local apps.<br />One workspace.</h1>
+          <p class="hero-description">Build apps that work together. Meitheal gives your schemas, functions, and React UI a shared local foundation.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#get-started">Get started</a>
+            <a class="button button-light" href="https://meithealjs.github.io/docs/">Read the docs</a>
+          </div>
+          <div class="install-command" aria-label="Install Meitheal command"><span class="prompt">$</span><code>npm i -g meitheal</code><button type="button" class="copy-button" data-copy="npm i -g meitheal" aria-label="Copy install command" title="Copy install command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span class="copy-status" aria-live="polite"></span></button></div>
+        </div>
+      </section>
+
+      <section class="section-intro section-wrap" id="features">
+        <p class="section-kicker">THE PLATFORM</p>
+        <h2>Everything your apps need to work as one.</h2>
+        <p>Write ordinary packages. The local runner supplies the shared services and trusted workspace underneath.</p>
+      </section>
+
+      <section class="feature-grid section-wrap" aria-label="Meitheal features">
+        <article class="feature-card feature-card-wide"><div class="feature-visual visual-workspace" aria-hidden="true"><div class="window"><div class="window-bar"><span></span><span></span><span></span><b>my-workspace</b></div><div class="tree"><div>▸ apps</div><div class="indent">◇ notes</div><div class="indent">◇ crm</div><div>▸ schemas</div><div>▸ functions</div></div><div class="window-panel"><span class="panel-label">WORKSPACE</span><strong>One place for every app.</strong><div class="panel-lines"><i></i><i></i><i></i></div></div></div></div><div class="feature-copy"><p class="feature-tag">SHARED WORKSPACE</p><h3>Apps belong together.</h3><p>Discover schemas, functions, routes, events, and workflows from the filesystem. Link apps into one local workspace.</p></div></article>
+        <article class="feature-card"><div class="feature-visual visual-data" aria-hidden="true"><div class="data-stack"><span>notes</span><span>customers</span><span>projects</span></div><div class="data-orbit orbit-one"></div><div class="data-orbit orbit-two"></div></div><div class="feature-copy"><p class="feature-tag">LOCAL DATA</p><h3>Own the data layer.</h3><p>Use SQLite through the runner, close to your apps and under your control.</p></div></article>
+        <article class="feature-card"><div class="feature-visual visual-policy" aria-hidden="true"><div class="policy-code"><span class="code-muted">// permissions are explicit</span><span><em>grants:</em> [</span><span>&nbsp; { <em>resource:</em> 'db/notes' },</span><span>]</span></div><div class="policy-glow"></div></div><div class="feature-copy"><p class="feature-tag">TRUST &amp; POLICY</p><h3>Clear boundaries by design.</h3><p>Declare resource grants for your apps. The runner provides policy and a trusted shell on loopback.</p></div></article>
+        <article class="feature-card"><div class="feature-visual visual-events" aria-hidden="true"><div class="event-track"><span>function</span><i></i><span>event</span><i></i><span>job</span></div></div><div class="feature-copy"><p class="feature-tag">BUILDING BLOCKS</p><h3>More than pages.</h3><p>Compose functions, events, jobs, and React interfaces in one application model.</p></div></article>
+      </section>
+
+      <section class="build-section section-wrap" aria-labelledby="build-title">
+        <div class="build-heading"><p class="section-kicker">THE DEVELOPER FLOW</p><h2 id="build-title">From empty directory to running workspace.</h2><p>Start locally, create an app, link it, and open the shell.</p><a class="text-link" href="https://meithealjs.github.io/docs/">Explore the documentation <span aria-hidden="true">↗</span></a></div>
+        <div class="terminal"><div class="terminal-top"><div class="terminal-dots"><i></i><i></i><i></i></div><span>terminal</span><button type="button" class="terminal-copy" data-copy="meitheal init ./my-workspace --name demo\ncd ./my-workspace\nmeitheal app create ./apps/notes --id customer-notes\ncd ./apps/notes &amp;&amp; pnpm install &amp;&amp; cd ../..\nmeitheal app link ./apps/notes --trust\nmeitheal dev\nmeitheal open" aria-label="Copy quickstart commands">Copy</button></div><pre><span class="terminal-comment"># Create a workspace</span>
+<span class="terminal-prompt">$</span> meitheal init ./my-workspace --name demo
+<span class="terminal-prompt">$</span> cd ./my-workspace
+
+<span class="terminal-comment"># Create and link an app</span>
+<span class="terminal-prompt">$</span> meitheal app create ./apps/notes --id customer-notes
+<span class="terminal-prompt">$</span> cd ./apps/notes &amp;&amp; pnpm install &amp;&amp; cd ../..
+<span class="terminal-prompt">$</span> meitheal app link ./apps/notes --trust
+
+<span class="terminal-comment"># Run locally</span>
+<span class="terminal-prompt">$</span> meitheal dev
+<span class="terminal-prompt">$</span> meitheal open</pre></div>
+      </section>
+
+      <section class="get-started section-wrap" id="get-started"><div><p class="section-kicker">GET STARTED</p><h2>Make something together.</h2><p>Install the CLI, follow the guides, or start from an empty Meitheal app template.</p></div><div class="get-started-links"><a class="button button-dark" href="https://meithealjs.github.io/docs/">Read the docs</a><a class="button button-light" href="https://github.com/meithealjs/app-starter">View app starter</a></div></section>
+    </main>
+    <footer class="site-footer"><div class="footer-inner section-wrap"><div><a class="footer-brand" href="#top">MEITHEAL<span>.</span></a><p>Local apps that share one workspace.</p></div><div class="footer-links"><div><strong>Explore</strong><a href="https://meithealjs.github.io/docs/">Documentation</a><a href="https://meithealjs.github.io/docs/guides/">Guides</a><a href="https://github.com/meithealjs/app-starter">App starter</a></div><div><strong>Project</strong><a href="https://github.com/William-McGonagle/meitheal">Source</a><a href="https://github.com/William-McGonagle/meitheal/releases">Releases</a><a href="https://github.com/William-McGonagle/meitheal/blob/main/LICENSE">MIT license</a></div></div></div><div class="footer-bottom section-wrap"><span>© <span id="year">2026</span> Meitheal</span><span>Open source. Built for local work.</span></div></footer>
+  </body>
+</html>
